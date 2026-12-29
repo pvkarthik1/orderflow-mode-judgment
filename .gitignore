@@ -1,0 +1,6 @@
+# Rebuilt by setup_orderflow.py
+*.duckdb
+*.duckdb.wal
+
+__pycache__/
+.venv/
